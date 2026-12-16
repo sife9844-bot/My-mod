@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "universalenchants",
+  "version": "${version}",
+  "name": "Universal Enchants",
+  "description": "Allows any enchantment on any tool or weapon and triggers lightning with Channeling.",
+  "authors": ["Player"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.universalenchants.UniversalEnchantsMod"]
+  },
+  "mixins": ["universalenchants.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

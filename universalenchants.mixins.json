@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.example.universalenchants.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "UniversalEnchantmentMixin",
+    "OffensiveEnchantmentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
